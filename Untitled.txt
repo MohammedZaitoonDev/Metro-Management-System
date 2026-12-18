@@ -1,0 +1,7 @@
+
+1 1 StationA StationB 2024-04-25 10 5
+2 2 StationC StationF 2024-04-25 15 11
+3 1 StationB StationD 2024-04-26 12 7
+4 3 StationE StationG 2024-04-27 8 4
+5 5 StationA StationC 2024-04-27 20 15
+6 4 StationH StationK 2024-04-28 25 18
