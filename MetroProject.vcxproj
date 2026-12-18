@@ -22,7 +22,7 @@
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{a065ef56-e24c-41c3-bced-ca9d3fdba7e1}</ProjectGuid>
-    <RootNamespace>ياربنخلص</RootNamespace>
+    <RootNamespace>MetroProject</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
     <ProjectName>Metro Project</ProjectName>
   </PropertyGroup>
